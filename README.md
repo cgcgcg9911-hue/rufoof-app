@@ -6,7 +6,7 @@
 
 تطبيق مجاني لطلاب الجامعات يرتب ملفاتك الدراسية: مرحلة، ثم كورس، ثم منهج. وفيه جدولك وامتحاناتك وواجباتك ودرجاتك وغيابك، مع تذكيرات قبل كل موعد. يعمل دون إنترنت ودون حساب، وتبقى ملفاتك في جهازك.
 
-**[تنزيل لأندرويد](https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.apk)** | تنزيل لآيفون وآيباد (قريباً)
+**[تنزيل لأندرويد](https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.apk)** | **[تنزيل لآيفون وآيباد](https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.ipa)**
 
 <img src="images/home.png" width="200" alt="المكتبة"> <img src="images/today.png" width="200" alt="صفحة اليوم"> <img src="images/subject.png" width="200" alt="محاضرات منهج"> <img src="images/marks.png" width="200" alt="الدرجات والمعدل">
 
@@ -63,6 +63,6 @@
 
 ---
 
-**Rufoof** is a free, offline study-file organizer and planner for university students, in Arabic and English. Get the [Android APK](https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.apk); an iPhone and iPad build is coming soon, to install with Sideloadly and a free Apple ID (renew every 7 days). Install updates over the old version; deleting the app deletes your files.
+**Rufoof** is a free, offline study-file organizer and planner for university students, in Arabic and English. Get the [Android APK](https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.apk), or the [iPhone and iPad IPA](https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.ipa) to install with Sideloadly and a free Apple ID (renew every 7 days). Install updates over the old version; deleting the app deletes your files.
 
 By Ali Abdulrahman
