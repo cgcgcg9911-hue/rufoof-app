@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "notes": {
-    "ar": "صفحة اليوم، والجدول، والامتحانات والواجبات بتذكيراتها، والدرجات والمعدل، والغياب.",
-    "en": "The Today screen, your schedule, exams and assignments with reminders, marks and average, and absences."
+    "ar": "تصوير الأوراق إلى PDF، والبحث داخل الملفات، ودمج PDF، وبطاقات المراجعة، والاختبار الذاتي، وأسئلة السنوات، ووضع الامتحان.",
+    "en": "Scan paper to PDF, search inside files, merge PDFs, flashcards, self-tests, past exams and exam mode."
   },
-  "android": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.apk",
-  "ios": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.1.0.ipa"
+  "android": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.2.0.apk",
+  "ios": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.2.0.ipa"
 }
