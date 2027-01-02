@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "notes": {
-    "ar": "التظليل والكتابة على PDF، وتسجيل المحاضرات مع ملاحظاتها، ووضع القراءة والقراءة بصوت مسموع، ومشاركة منهج كامل، والنقل بين جهازين دون إنترنت، وقوالب الكليات.",
-    "en": "Highlight and write on PDFs, record lectures with notes, reading mode and reading aloud, share a whole subject, transfer between devices without internet, and college templates."
+    "ar": "أربعة تصاميم تختار منها، و19 صوتاً للقراءة، وترجمة الملفات، وفتح وورد وباوربوينت وتحويلها إلى PDF، والبحث داخل أي ملف، ونظام درجات تبنيه بنفسك، ونظري وعملي وأيام العطل في الجدول، وإصلاح الصفحات الداكنة.",
+    "en": "Four designs to choose from, 19 reading voices, file translation, Word and PowerPoint opened and turned into PDF, search inside any file, a grading system you build yourself, theory, practical and days off in the schedule, and a fix for dark pages."
   },
-  "android": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.3.0.apk",
-  "ios": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.3.0.ipa"
+  "android": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.4.0.apk",
+  "ios": "https://github.com/cgcgcg9911-hue/rufoof-app/raw/main/download/rufoof-1.4.0.ipa"
 }
